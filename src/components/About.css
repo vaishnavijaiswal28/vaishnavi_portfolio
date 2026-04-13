@@ -1,0 +1,63 @@
+.about-section { padding: 7rem 0; }
+.section-header { margin-bottom: 3rem; }
+.section-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem;
+  color: #3b82f6;
+  display: block;
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.05em;
+}
+.section-header h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  color: #f8fafc;
+  letter-spacing: -0.025em;
+}
+.about-content p {
+  font-size: 1.1rem;
+  color: #94a3b8;
+  line-height: 1.8;
+  max-width: 700px;
+  margin-bottom: 1.25rem;
+}
+.about-content strong { color: #e2e8f0; }
+.experience-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+.exp-item {
+  padding: 1.75rem;
+  border-radius: 1rem;
+  transition: transform 0.3s, border-color 0.3s;
+  text-align: left;
+}
+.exp-item:hover {
+  transform: translateX(8px);
+  border-color: rgba(59,130,246,0.3);
+}
+.exp-date {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem;
+  color: #3b82f6;
+  margin-bottom: 0.5rem;
+  display: inline-block;
+}
+.exp-item h4 {
+  font-size: 1.2rem;
+  color: #f8fafc;
+  margin-bottom: 0.25rem;
+}
+.exp-item h5 {
+  font-size: 1rem;
+  color: #94a3b8;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+.exp-item p {
+  font-size: 0.95rem;
+  margin-bottom: 0;
+}
+
